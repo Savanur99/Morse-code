@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morse Code Translator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-container">
+        <!-- Dictionary Table -->
+        <div class="dictionary">
+            <h2>Morse Code Dictionary</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Character</th>
+                        <th>Morse Code</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>A</td><td>.-</td></tr>
+                    <tr><td>B</td><td>-...</td></tr>
+                    <tr><td>C</td><td>-.-.</td></tr>
+                    <tr><td>D</td><td>-..</td></tr>
+                    <tr><td>E</td><td>.</td></tr>
+                    <tr><td>F</td><td>..-.</td></tr>
+                    <tr><td>G</td><td>--.</td></tr>
+                    <tr><td>H</td><td>....</td></tr>
+                    <tr><td>I</td><td>..</td></tr>
+                    <tr><td>J</td><td>.---</td></tr>
+                    <tr><td>K</td><td>-.-</td></tr>
+                    <tr><td>L</td><td>.-..</td></tr>
+                    <tr><td>M</td><td>--</td></tr>
+                    <tr><td>N</td><td>-.</td></tr>
+                    <tr><td>O</td><td>---</td></tr>
+                    <tr><td>P</td><td>.--.</td></tr>
+                    <tr><td>Q</td><td>--.-</td></tr>
+                    <tr><td>R</td><td>.-.</td></tr>
+                    <tr><td>S</td><td>...</td></tr>
+                    <tr><td>T</td><td>-</td></tr>
+                    <tr><td>U</td><td>..-</td></tr>
+                    <tr><td>V</td><td>...-</td></tr>
+                    <tr><td>W</td><td>.--</td></tr>
+                    <tr><td>X</td><td>-..-</td></tr>
+                    <tr><td>Y</td><td>-.--</td></tr>
+                    <tr><td>Z</td><td>--..</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Translator -->
+        <div class="translator">
+            <h1>Morse Code Translator</h1>
+            <p class="description">Translate text to Morse Code and vice versa.</p>
+
+            <div class="input-section">
+                <label for="textInput">Enter Text:</label>
+                <textarea id="textInput" placeholder="Type text here..." rows="4"></textarea>
+            </div>
+            <button onclick="translateToMorse()">Translate to Morse Code</button>
+
+            <div class="output-section">
+                <label for="morseOutput">Morse Code:</label>
+                <textarea id="morseOutput" placeholder="Morse code will appear here..." rows="4" readonly></textarea>
+            </div>
+
+            <div class="input-section">
+                <label for="morseInput">Enter Morse Code:</label>
+                <textarea id="morseInput" placeholder="Type Morse code here..." rows="4"></textarea>
+            </div>
+            <button onclick="translateToText()">Translate to Text</button>
+
+            <div class="output-section">
+                <label for="textOutput">Text Output:</label>
+                <textarea id="textOutput" placeholder="Text will appear here..." rows="4" readonly></textarea>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
